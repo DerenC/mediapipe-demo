@@ -1,0 +1,9 @@
+[project]
+name = "mediapipe-demo"
+version = "0.1.0"
+description = "This project is to experiment with mediapipe 0.10.31."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mediapipe>=0.10.31",
+]
